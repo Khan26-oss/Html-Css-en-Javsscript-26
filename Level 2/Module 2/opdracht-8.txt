@@ -1,0 +1,24 @@
+Opdracht 8: Datatypes herkennen
+Doel: Datatypes voorspellen en verifiëren.
+
+Wat is het datatype van elke variabele? Voorspel eerst, test daarna!
+
+let a = 25;  nummber
+let b = "25"; string
+let c = true;   boolen 
+let d = "true"; string
+let e;  Undfined
+let f = null; null
+let g = 3.14; nummber
+let h = "Hello"; string
+
+
+correcte antwoorden:
+a = number
+b = string (let op de aanhalingstekens!)
+c = boolean
+d = string (let op de aanhalingstekens!)
+e = undefined
+f = null
+g = number
+h = string
