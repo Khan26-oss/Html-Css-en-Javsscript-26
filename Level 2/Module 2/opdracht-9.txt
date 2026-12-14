@@ -1,0 +1,15 @@
+let test1 = 100;  nummber. omdat het een getal is zonder aanhalingstekens.
+let test2 = "100"; is een string, omdat het getal tussen dubbele aanhalingstekens staat. JavaScript ziet het daardoor als tekst.
+let test3 = true;  is een boolean, omdat true een waarde is die alleen waar of onwaar kan zijn (true of false).
+let test4 = "true"; is een string, omdat true tussen dubbele aanhalingstekens staat. JavaScript ziet het daardoor als tekst en niet als een boolean.
+
+console.log("test1 type:", typeof(test1));
+console.log("test2 type:", typeof(test2));
+console.log("test3 type:", typeof(test3));
+console.log("test4 type:", typeof(test4));
+Kopieer
+Beantwoord daarna: waarom zijn test1 en test2 verschillend? En test3 en test4?
+
+Verwachte output:
+
+test1 type: number, test2 type: string, test3 type: boolean, test4 type: string
