@@ -3,6 +3,7 @@ Doel: Datatypes voorspellen en verifiëren.
 
 Wat is het datatype van elke variabele? Voorspel eerst, test daarna!
 
+mijn Voorspel
 let a = 25;  nummber
 let b = "25"; string
 let c = true;   boolen 
