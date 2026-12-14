@@ -1,0 +1,11 @@
+ Opdracht 1: Begripscheck
+Doel: Het begrip variabele begrijpen.
+
+Waarom heeft een variabele een naam nodig?
+antwoord: Een variable heeft naam nodig zodat computer weet waar de opgeslagen informatie staat en deze later terug kan vinden.
+
+Wat is het verschil tussen het geheugen en een variabele?
+antwoord:   het geheugen is waar de coomputer dingen bewaart en een varibel is een naam waarme de  compuet iets kan onthouden.
+
+Schrijf je antwoorden in je eigen woorden in antwoorden.txt.
+✔️ Klaar als: je beide vragen in je eigen woorden (niet gekopieerd!) hebt beantwoord.

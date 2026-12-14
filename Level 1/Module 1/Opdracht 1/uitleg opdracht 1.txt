@@ -1,0 +1,13 @@
+Element: a
+Openingstag: <a href="https://rocmn.nl" target="_blank">
+Sluitingstag: </a>
+Attributen: href, target
+Eerste attribuutwaarde: https://rocmn.nl
+
+Snippet B
+
+Element: img
+Openingstag: <img src="foto.jpg" alt="Een foto van de campus">
+Sluitingstag: geen, omdat <img> geen sluitingstag heeft
+Attributen: src, alt
+Eerste attribuutwaarde: foto.jpg

@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  padding: 20px;
+}
+
+/* Hoofdindeling met grid-template-areas */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "nav    main"
+    "footer footer";
+  gap: 16px;
+}
+
+/* Header */
+header {
+  grid-area: header;
+  background-color: #2b2d8a;
+  color: white;
+  padding: 24px 30px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  background-color: #c026a0;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.header-info h1 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.header-info p {
+  font-size: 14px;
+  color: #d1d5f0;
+}
+
+/* Navigatie sidebar */
+nav {
+  grid-area: nav;
+  background-color: #191b63;
+  color: white;
+  padding: 24px 20px;
+  border-radius: 10px;
+  min-height: 360px;
+}
+
+nav h2 {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  color: #9ba0d4;
+  margin-bottom: 16px;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav a {
+  display: block;
+  padding: 12px 0;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #e879f9;
+}
+
+/* Main gebied */
+main {
+  grid-area: main;
+  background-color: white;
+  padding: 28px;
+  border-radius: 10px;
+}
+
+main h2 {
+  color: #2b2d8a;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* Nested grid voor de 4 projecten */
+.projecten-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.project-kaart {
+  background-color: #f3f4fc;
+  padding: 18px 20px;
+  border-radius: 8px;
+  border-left: 4px solid #2b2d8a;
+}
+
+.project-kaart h3 {
+  color: #2b2d8a;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.project-kaart p {
+  color: #4b5563;
+  font-size: 14px;
+}
+
+/* Footer */
+footer {
+  grid-area: footer;
+  background-color: #7b808a;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+

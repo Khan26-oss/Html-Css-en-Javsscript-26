@@ -1,0 +1,92 @@
+/*Algemene instellingen*/
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #263238;
+
+}
+
+/*Header*/
+header{
+    background-color: #263c8f;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 40px;
+}
+
+/*Navigatie*/
+nav{
+    background-color: #17245c;
+    text-align: center;
+    padding: 15px;
+
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+
+}
+nav a:hover{
+    text-decoration: underline;
+
+}
+
+/* menu*/
+main{
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+
+}
+
+
+section, article,aside{
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgb(0, 0, 0, 0.1);
+
+}
+
+h2{
+    color: #263c8f;
+}
+
+h3{
+    color: #4056a1;
+}
+
+
+/* Hobby's lijst*/
+li{
+    margin: 8px 0;
+
+}
+/*Aside*/
+aside{
+    border-left: 5px solid #263c8f;
+    font-style: italic;
+
+}
+
+/* Footer */
+footer{
+    background-color: #17245c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer h2{
+    color: white;
+}

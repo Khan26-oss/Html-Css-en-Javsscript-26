@@ -1,0 +1,18 @@
+body{
+    font-family: Arial, sans-serif;
+}
+h1{
+    color:blue;
+}
+P{
+    color:#2a2929e9;
+    line-height: 1.5;
+    font-size: 16px;
+}
+.highlight{
+    background-color: yellow;
+}
+#main{
+    border : 1px solid black;
+    padding: 20px;
+}

@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Opdracht 11 - Pseudo-elementen</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f0f2fb;
+      margin: 30px;
+    }
+
+    /* Deel A - Lijst met pijlen */
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 15px;
+    }
+
+    li::before {
+      content: "→";
+      color: #2E3192;
+      margin-right: 10px;
+    }
+
+    /* Deel B - Kop met decoratieve lijn */
+    h2 {
+      position: relative;
+      display: inline-block;
+      padding-bottom: 10px;
+    }
+
+    h2::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(to right, #2E3192, #BF1CA9);
+    }
+
+    /* Kaarten */
+    .container {
+      display: flex;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .kaart {
+      background-color: white;
+      padding: 25px;
+      width: 330px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px #ddd;
+    }
+
+    p {
+      line-height: 1.5;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Deel A -->
+    <div class="kaart">
+      <h3>::BEFORE — PIJLEN VOOR LIJST</h3>
+
+      <ul>
+        <li>HTML structuur</li>
+        <li>CSS opmaak</li>
+        <li>Flexbox layouts</li>
+        <li>Responsive design</li>
+      </ul>
+    </div>
+
+    <!-- Deel B -->
+    <div class="kaart">
+      <h3>::AFTER — DECORATIEVE LIJN</h3>
+
+      <h2>Sectietitel</h2>
+
+      <p>
+        De lijn onder de kop is gemaakt met
+        ::after — geen extra HTML-element nodig.
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Variabelen</title>
+
+  <style>
+    /* Stap 1: CSS variabelen */
+    :root {
+      --kleur-primair: #2E3192;
+      --kleur-accent: #BF1CA9;
+      --kleur-achtergrond: #f0f2fb;
+      --kleur-kaart: white;
+      --kleur-tekst: #222222;
+      --lettergrootte: 16px;
+      --afronding: 8px;
+      --ruimte: 20px;
+      --rand-dikte: 4px;
+    }
+
+    /* Bonus: donkere thema */
+    .dark-thema {
+      --kleur-primair: #BF1CA9;
+      --kleur-accent: #2E3192;
+      --kleur-achtergrond: #222222;
+      --kleur-kaart: #444444;
+      --kleur-tekst: white;
+    }
+
+    /* Algemene stijl */
+    body {
+      background-color: var(--kleur-achtergrond);
+      color: var(--kleur-tekst);
+      font-size: var(--lettergrootte);
+      font-family: Arial;
+      margin: var(--ruimte);
+    }
+
+    /* Header */
+    header {
+      background-color: var(--kleur-primair);
+      color: white;
+      padding: var(--ruimte);
+      border-radius: var(--afronding);
+      margin-bottom: var(--ruimte);
+    }
+
+    /* Kaarten */
+    .kaarten {
+      display: flex;
+      gap: var(--ruimte);
+      margin-bottom: var(--ruimte);
+    }
+
+    .kaart {
+      background-color: var(--kleur-kaart);
+      color: var(--kleur-tekst);
+      border-left: var(--rand-dikte) solid var(--kleur-primair);
+      padding: var(--ruimte);
+      border-radius: var(--afronding);
+      flex: 1;
+    }
+
+    /* Knop */
+    button {
+      background-color: var(--kleur-accent);
+      color: white;
+      padding: var(--ruimte);
+      border: none;
+      border-radius: var(--afronding);
+      font-size: var(--lettergrootte);
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: var(--kleur-primair);
+    }
+
+    /* Codeblok */
+    pre {
+      background-color: var(--kleur-kaart);
+      color: var(--kleur-tekst);
+      padding: var(--ruimte);
+      border-radius: var(--afronding);
+      margin-top: var(--ruimte);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>Mijn Website — gestyled met CSS-variabelen</h2>
+  </header>
+
+  <main>
+
+    <div class="kaarten">
+
+      <div class="kaart">
+        Kaart 1 — border via --kleur-primair
+      </div>
+
+      <div class="kaart">
+        Kaart 2 — padding via --ruimte
+      </div>
+
+      <div class="kaart">
+        Kaart 3 — afronden via --afronding
+      </div>
+
+    </div>
+
+    <button>Knop via --kleur-accent</button>
+
+    <pre>
+:root {
+  --kleur-primair: #2E3192;
+  --kleur-accent: #BF1CA9;
+  --lettergrootte: 16px;
+  --afronding: 8px;
+}
+    </pre>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+Doel: Het juiste sleutelwoord kiezen per situatie.
+
+Bepaal of je let, const of var zou gebruiken voor:
+
+De naam van een gebruiker (kan veranderen tijdens een sessie)
+antwoord: letgebruikersNaam();
+
+De waarde van PI (3.14159)
+const PI(3.14159) Omdat de waarde van PI altijd hetzelfde blijft en niet opnieuw toegewezen hoeft te worden
+
+Een teller in een loop
+let i – Omdat de teller bij elke herhaling van de loop met bijvoorbeeld 1 verhoogd moet kunnen worden.
+
+Het huidige jaar (verandert niet tijdens runtime)
+const HUIDIG_JAAR = 2024 – Omdat het jaartal tijdens het uitvoeren van het programma niet verandert. Daarom hoeft de variabele geen nieuwe waarde te krijgen.
+
+Een score in een game (verandert vaak)
+let score – Omdat de score tijdens het spelen steeds hoger of lager kan worden. De variabele moet dus aanpasbaar zijn.

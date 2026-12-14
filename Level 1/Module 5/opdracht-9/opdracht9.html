@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selector test</title>
+   <style>
+    /* Opdracht 1: body margin 10px, achtergrond #eff7d0, lettertype Arial */
+    body {
+      font-family: Arial;
+      margin: 10px;
+      background-color: #eff7d0;
+    }
+
+    /* Opdracht 2: nav achtergrond rgb(215,200,200), padding 2% rondom */
+    nav {
+      background-color: rgb(215, 200, 200);
+      padding: 2%;
+    }
+
+    /* Opdracht 3: div onder nav */
+    nav > div {
+      display: inline-block;
+      width: 300px;
+      margin-right: 2%;
+    }
+
+    /* Opdracht 4: h2 als directe child van main → rood */
+    main > h2 {
+      color: red;
+    }
+
+    /* Opdracht 5: alle h2 onder article onderstrepen */
+    article h2 {
+      text-decoration: underline;
+    }
+
+    /* Oneven artikelen groen */
+    section article:nth-child(odd) h2 {
+      color: green;
+    }
+
+    /* Even artikelen rood */
+    section article:nth-child(even) h2 {
+      color: red;
+    }
+
+    /* Opdracht 6: derde article */
+    article:nth-child(3) {
+      border: 1px solid black;
+      border-radius: 10px;
+      padding: 2%;
+      background-color: #333;
+      color: white;
+    }
+
+    /* Opdracht 7: grijze border onder het laatste article */
+    article:last-child {
+      border: 5px solid gray;
+    }
+
+    /* Opdracht 8: alle div na main */
+    main ~ div {
+      font-style: italic;
+      font-size: 0.7em;
+    }
+
+    /* Opdracht 9: footer */
+    footer {
+      font-family: Arial;
+      font-size: 8px;
+      border-top: 1px solid gray;
+    }
+  </style>
+    
+</head>
+<body>
+  <header>
+    <nav>
+      <div><a href="#">item 1</a></div>
+      <div><a href="#">item 2</a></div>
+      <div><a href="#">item 3</a></div>
+      <hr>
+    </nav>
+  </header>
+  <main>
+    <h2>Deze tekst wordt rood</h2>
+    <div>wij wensen je veel leesplezier</div>
+    <section>
+      <article><h2>1e artikel</h2><p>Inhoud 1e artikel</p></article>
+      <article><h2>2e artikel</h2><p>Inhoud 2e artikel</p></article>
+      <article><h2>3e artikel</h2><p>Inhoud 3e artikel</p></article>
+      <article><h2>4e artikel</h2><p>Inhoud 4e artikel</p></article>
+    </section>
+  </main>
+  <div>auteur: J.Johnson</div>
+  <div>plaats: Amersfoort</div>
+  <footer><div>Copyright 2025–2026, ICT College</div></footer>
+</body>
+</html>

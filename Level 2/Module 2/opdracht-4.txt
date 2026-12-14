@@ -1,0 +1,4 @@
+  mijn voor speling was dat de binnen block word sowiso blauw
+   maar wist het buiten block niet welke kleur maar toen uitgevoerd en in 
+   console bekijek dat er staat buiten block rood.
+        

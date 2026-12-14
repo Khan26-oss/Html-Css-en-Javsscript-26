@@ -1,0 +1,37 @@
+body{
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    
+}
+
+a.link{
+    color: orange;
+}
+    
+a.visited{
+    color: green;
+}
+
+a:hover{
+    text-decoration: none;
+}
+
+tr:nth-child(odd){
+    background-color: #333;
+    color: white;
+
+}
+
+th, td{
+    padding: 10px;
+    border: 1px solid black;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+article p:first-child {
+    font-size: 150%;
+    color: red;
+}

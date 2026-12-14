@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn {
+            padding: 10px 16px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .btn-succes {
+            background-color: #198754;
+            color: white;
+            border: 1px solid #146c43;
+        }
+
+        .btn-gevaar {
+            background-color: #dc3545;
+            color: white;
+            border: 1px solid #b02a37;
+        }
+
+        .btn-waarschuwing {
+            background-color: #ffc107;
+            color: black;
+            border: 1px solid #cc9a06;
+        }
+
+        .btn-uitgeschakeld {
+            background-color: #6c757d;
+            color: white;
+            border: 1px solid #565e64;
+            cursor: not-allowed;
+        }
+        .btn:hover {
+            opacity: 0.8;
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>button element</h1>
+
+    <button class="btn btn-succes">Opslaan</button>
+    <button class="btn btn-gevaar">Verwijderen</button>
+    <button class="btn btn-waarschuwing">Let op</button>
+    <button class="btn btn-uitgeschakeld" disabled>Uitgeschakeld</button>
+</body>
+</html>
