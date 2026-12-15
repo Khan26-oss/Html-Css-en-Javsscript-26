@@ -1,0 +1,14 @@
+🔧 Opdracht 7: Expressies herkennen
+Doel: Regels met en zonder expressie onderscheiden.
+
+Welke regels bevatten een expressie?
+
+let x;                  // 1
+x = 10;                 // 2    Expressie, omdat 10 een waarde oplevert die aan x wordt toegewezen.
+let y = x + 5;          // 3    Expressie, omdat x + 5 een berekening is.
+console.log(y);         // 4    
+y++;                    // 5     y++; Expressie, omdat y met 1 wordt verhoogd.
+Kopieer
+Verwachte output:
+
+Een overzicht van welke regels een expressie bevatten en waarom
