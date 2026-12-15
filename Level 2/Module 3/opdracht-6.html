@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let leeftijd = 20;
+    let heeftRijbewijs = true;
+
+    console.log(leeftijd >= 18 && heeftRijbewijs); // leeftijd is groter of gelijk 18 moet zijn dus de persoon is 18 jaar oud heeft die persoon rijbewijs ja dan is het true
+    console.log(leeftijd >= 18 || heeftRijbewijs); // Hier moet ten minste een waarde moet klopt zijn dus leeftijd>=18 dus het is true 
+    console.log(!(leeftijd < 18)); // Hier staat een uitroepteken !. Dat betekent NIET. Het draait het antwoord om.- Leeftijd is 20.
+//Is 20 kleiner dan 18?
+//Nee! false. dus antwword draait om dan is het antwoord falese als true 
+    console.log(leeftijd > 25 || heeftRijbewijs); // is 25 gorten dan 25 nee false wij kijken naar andere combinatie heeft die persson rijbewijs ja dan || die betektn dat een deel teminste moet goed zijn 
+    console.log(leeftijd > 25 && heeftRijbewijs); //- Leeftijd is 20.- Is 20 groter dan 25? - Nee! false.
+    </script>
+</body>
+</html>
