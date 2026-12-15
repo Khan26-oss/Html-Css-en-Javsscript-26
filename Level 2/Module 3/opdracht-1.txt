@@ -1,0 +1,23 @@
+🔧 Opdracht 1: Begripscheck
+Doel: Het verschil begrijpen tussen een operator en een expressie.
+
+Beantwoord in je eigen woorden:
+Wat is het verschil tussen een operator en een expressie?
+Geef een voorbeeld van een expressie uit het dagelijks leven (niet code)
+Schrijf je antwoorden op in een .txt bestand.
+
+antwoorden:
+Wat is het verschil tussen een operator en een expressie?
+Een operator is een teken of symbol dat aangeeft welke bewerking je moet uitvoeren.
+Bijvoorbeld + , -, *, /
+
+Een expressie is een combinatie van waarden en operatoros die samen een berkening vormen.
+voorbeeld:
+operator +
+expressie 5 + 3
+
+2. Voorbeeld uit het dagelijks leven
+Een voorbeeld van een expressie uit het dagelijks leven is:
+Je koopt een brood van €2 en een pak melk van €1,50.
+De expressie is: €2 + €1,50 = €3,50.
+De operator is het plusteken + en de expressie is de volledige berekening.
