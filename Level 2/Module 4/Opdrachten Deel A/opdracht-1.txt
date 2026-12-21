@@ -1,0 +1,12 @@
+let totaal = prijs * aantal;
+Hier wordt alleen gerekend. Je hoeft niets te controleren. ❌
+
+2. Leeftijdscontrole voor een film (16+)
+Je moet controleren of iemand 16 jaar of ouder is. Daarvoor gebruik je if. ✅
+
+3. Een variabele declareren
+let naam = "Jan";
+Je slaat alleen een naam op. Je hoeft niets te controleren. ❌
+
+4. Inloggen met username en password
+Je moet controleren of de gebruikersnaam en het wachtwoord kloppen. Daarvoor gebruik je if. ✅
